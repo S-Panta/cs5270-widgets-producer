@@ -1,0 +1,10 @@
+{
+    "resource": "/widgets",
+    "path": "/widgets",
+    "httpMethod": "POST",
+    "headers": {
+        "Content-Type": "application/json"
+    },
+    "isBase64Encoded": false,
+    "body": "{\"type\":\"update\",\"requestId\":\"b2c3d4e5-0000-4a11-8f22-1234567890ab\",\"widgetId\":\"0f8fad5b-d9cb-469f-a165-70867728950e\",\"owner\":\"Mary Matthews\",\"label\":\"Updated label\",\"otherAttributes\":[{\"name\":\"color\",\"value\":\"blue\"}]}"
+}
