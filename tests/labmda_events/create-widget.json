@@ -1,0 +1,10 @@
+{
+    "resource": "/widgets",
+    "path": "/widgets",
+    "httpMethod": "POST",
+    "headers": {
+        "Content-Type": "application/json"
+    },
+    "isBase64Encoded": false,
+    "body": "{\"type\":\"create\",\"requestId\":\"6a1e2f0c-1b7d-4c53-9d0e-2f4a8b7c9d11\",\"widgetId\":\"0f8fad5b-d9cb-469f-a165-70867728950e\",\"owner\":\"Mary Matthews\",\"label\":\"Test widget\",\"description\":\"Created from Lambda console\",\"otherAttributes\":[{\"name\":\"color\",\"value\":\"red\"}]}"
+}
